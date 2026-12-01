@@ -1,0 +1,17 @@
+municipality,venue_type,ph_attendees,overlap_total,attended_PD,attended_PPA,attended_both,attended_none,attended_earlier,share_previous,tally_equals_attendance
+Afonso Cláudio,local,65,65,15,20,5,35,30,0.46153846153846156,TRUE
+Águia Branca,regional (Colatina),12,12,9,4,4,3,9,0.75,TRUE
+Alto Rio Novo,regional (Colatina),46,46,12,15,10,29,17,0.3695652173913043,TRUE
+Baixo Guandu,regional (Colatina),13,11,4,8,6,5,6,0.5454545454545454,FALSE
+Colatina,regional (Colatina),6,7,5,5,5,2,5,0.7142857142857143,FALSE
+Governador Lindenberg,local,78,41,35,15,11,2,39,0.9512195121951219,FALSE
+Itaguaçu,regional (Colatina),10,10,8,7,7,2,8,0.8,TRUE
+Itarana,local,85,74,15,13,13,59,15,0.20270270270270271,FALSE
+Laranja da Terra,local,38,38,23,16,16,15,23,0.6052631578947368,TRUE
+Mantenópolis,regional (Colatina),18,19,3,4,3,15,4,0.21052631578947367,FALSE
+Marilândia,regional (Colatina),22,22,13,15,12,6,16,0.7272727272727273,TRUE
+Pancas,regional (Colatina),7,7,4,4,4,3,4,0.5714285714285714,TRUE
+São Domingos do Norte,local,108,108,26,20,17,79,29,0.26851851851851855,TRUE
+São Gabriel da Palha,regional (Colatina),19,19,11,4,4,8,11,0.5789473684210527,TRUE
+São Roque do Canaã,regional (Colatina),22,22,8,8,7,13,9,0.4090909090909091,TRUE
+Vila Valério,regional (Colatina),27,28,17,14,12,9,19,0.6785714285714286,FALSE
