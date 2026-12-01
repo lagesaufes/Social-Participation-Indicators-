@@ -1,0 +1,27 @@
+columns,definition
+"municipality, key",Municipality name and normalized key
+wave,1 = consortium municipalities plus Viana and Venda Nova do Imigrante; 2 = state-secretariat contract municipalities
+"stage, stage_status","PD, PPA, PH; held_recorded or not_recorded (no meeting in the dataset)"
+"meeting_date, venue_type",Date of the meeting; local or regional (Colatina) for hearings
+attendees,Attendance records of the meeting (all attendees)
+"population, population_year",IBGE estimate for the reference year (2014 wave 1; 2016 wave 2)
+"orgs_rep, orgs_total",RI1 numerator (organizations or movements represented) and denominator (organizations mapped)
+"agencies_rep, agencies_total",RI2 numerator and denominator
+"localities_rep, localities_total",TRI numerator (localities declared) and denominator (localities registered)
+"mi_yes, cci_yes",Affirmative answers to the motivation and comprehension items
+"mi_forms, cci_forms","Forms returned for each item (sum of yes, no, in part, and no answer)"
+"mi_no, mi_partly, mi_nr (and cci_*)","No, in part, and no answer or illegible"
+"mi_source, cci_source",Source of the count of affirmative answers
+instrument,A: first-wave and planning/hearing items; B: second-wave diagnosis items
+"posters, flyers, invitations, phone_calls",Outreach instruments recorded for diagnosis meetings
+outreach_total,AOI denominator (calculation sheets)
+"outreach_den_official, outreach_den_raw, outreach_den_S2",Alternative outreach denominators: calculation sheets; sum of recorded instruments; earlier dataset
+ph_prev_*,"Hearing attendees who attended the diagnosis (PD), the planning meeting (PPA), both, or neither (16 hearings; first block of each sheet of the source workbook)"
+ph_overlap_total,"Tally total (earlier + neither); the earlier-attendance tally of a hearing"
+ph_overlap_matches_attendance,TRUE when the tally total equals the recorded hearing attendance (10 of 16 hearings)
+RI1_status,defined or undefined_no_mapped_organizations
+"RI1, RI2, TRI",Ratios from the counts above
+RI3,100 x attendees / population (attendees per 100 inhabitants)
+"MI, CCI",Affirmative answers / attendees
+"MI_forms_based, CCI_forms_based",Affirmative answers / returned forms
+"AOI, AOI_S2den",Attendees / outreach_total; attendees / earlier-dataset denominator

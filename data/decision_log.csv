@@ -1,0 +1,60 @@
+municipality,stage,variable,value_used,alternatives,rule,author_confirmation_needed
+Afonso Cláudio,ALL,population,32502,S2:35502,"IBGE estimate for 2014 (first wave 2014, second wave 2016); S2 value differs from the IBGE series",N
+Afonso Cláudio,PPA,outreach_total,162.0,S2-implied 164.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Afonso Cláudio,PH,outreach_total,100.0,S2-implied 104.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Águia Branca,PH,outreach_total,80.0,S2-implied 124.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Alegre,ALL,population,32175,S2:30768,"IBGE estimate for 2016 (first wave 2014, second wave 2016); S2 value differs from the IBGE series",N
+Alto Rio Novo,PH,outreach_total,70.0,S2-implied 97.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Baixo Guandu,PPA,MI_yes,13.0,official:12.0; S2~12.0,forms tally used (forms tally has priority),N
+Baixo Guandu,PPA,CCI_yes,15.0,official:12.0; S2~12.0,forms tally used (forms tally has priority),N
+Baixo Guandu,PPA,attendees,21.0,tally sheet header: 58,Header in the tally sheet disagrees with the attendance record; dissertation/official attendance used,N
+Baixo Guandu,PH,outreach_total,80.0,S2-implied 83.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Colatina,PH,attendees,6.0,tally sheet header: 12,Header in the tally sheet disagrees with the attendance record; dissertation/official attendance used,N
+Colatina,PH,outreach_total,100.0,S2-implied 120.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Governador Lindenberg,PD,outreach_total,764.0,S2 instrument columns sum to 770,Official calculation sheet used for the denominator; S2 instrument columns kept as raw record,Y
+Governador Lindenberg,PPA,RI1_PPA,1/4,S2 ratio 0.7500,S2 ratio does not match the counts in the official calculation sheet; counts used,N
+Governador Lindenberg,PH,RI1_PH,0/4,S2 ratio 0.2500,S2 ratio does not match the counts in the official calculation sheet; counts used,N
+Governador Lindenberg,PH,outreach_total,140.0,S2-implied 100.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Itaguaçu,PD,outreach_total,604.0,S2 instrument columns sum to 563,Official calculation sheet used for the denominator; S2 instrument columns kept as raw record,Y
+Itaguaçu,PH,outreach_total,70.0,S2-implied 75.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Itarana,PH,outreach_total,80.0,S2-implied 89.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Iúna,PD,outreach_total,440.0,S2 instrument columns sum to 432,Official calculation sheet used for the denominator; S2 instrument columns kept as raw record,Y
+Jaguaré,PD,outreach_total,442.0,S2 instrument columns sum to 435,Official calculation sheet used for the denominator; S2 instrument columns kept as raw record,Y
+Laranja da Terra,PPA,outreach_total,162.0,S2-implied 108.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Laranja da Terra,PH,outreach_total,147.0,S2-implied 101.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Mantenópolis,PPA,outreach_total,149.0,S2-implied 87.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Mantenópolis,PH,attendees,18.0,tally sheet header: 19,Header in the tally sheet disagrees with the attendance record; dissertation/official attendance used,N
+Mantenópolis,PH,outreach_total,203.0,S2-implied 212.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Marilândia,PD,outreach_total,487.0,S2 instrument columns sum to 587,Official calculation sheet used for the denominator; S2 instrument columns kept as raw record,Y
+Marilândia,PPA,outreach_total,95.0,S2-implied 149.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Marilândia,PH,outreach_total,70.0,S2-implied 162.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Pancas,ALL,population,23273,S2:12224,"IBGE estimate for 2014 (first wave 2014, second wave 2016); S2 value differs from the IBGE series",N
+Pancas,PH,outreach_total,80.0,S2-implied 105.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+São Domingos do Norte,PH,outreach_total,100.0,S2-implied 162.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+São Gabriel da Palha,PPA,outreach_total,162.0,S2-implied 274.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+São Gabriel da Palha,PH,CCI_yes,15.0,official:15.0; S2~17.0,forms tally used (forms tally has priority),N
+São Gabriel da Palha,PH,outreach_total,315.0,S2-implied 83.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+São Roque do Canaã,PH,MI_forms,23.0,attendees:22,Returned forms exceed recorded attendance; possible attendance under-count (flag kept),Y
+São Roque do Canaã,PH,CCI_forms,23.0,attendees:22,Returned forms exceed recorded attendance; possible attendance under-count (flag kept),Y
+São Roque do Canaã,PH,outreach_total,201.0,S2-implied 158.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Sooretama,ALL,population,28509,S2:27966,"IBGE estimate for 2016 (first wave 2014, second wave 2016); S2 value differs from the IBGE series",N
+Sooretama,PD,MI_yes,43.0,official:42.0; S2~42.0,forms tally used (forms tally has priority),N
+Venda Nova do Imigrante,ALL,population,23313,S2:23774,"IBGE estimate for 2014 (first wave 2014, second wave 2016); S2 value differs from the IBGE series",N
+Venda Nova do Imigrante,PPA,attendees,31,official sheet: 61,Dissertation table 8-2 reports 31; the official sheet repeats the diagnosis count (61),N
+Venda Nova do Imigrante,PPA,MI_yes,18.0,official:18.0; S2~31.0,official sheet used (forms tally has priority),N
+Viana,ALL,population,73318,S2:64999,"IBGE estimate for 2014 (first wave 2014, second wave 2016); S2 value differs from the IBGE series",N
+Viana,PD,outreach_total,2556.0,S2 instrument columns sum to 1984,Official calculation sheet used for the denominator; S2 instrument columns kept as raw record,Y
+Viana,PPA,outreach_total,255.0,S2-implied 228.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Viana,PH,CCI_yes,16.0,official:16.0; S2~13.0,official sheet used (forms tally has priority),N
+Viana,PH,outreach_total,56.0,S2-implied 151.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Vila Valério,PPA,outreach_total,145.0,S2-implied 144.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Vila Valério,PH,attendees,27.0,tally sheet header: 30,Header in the tally sheet disagrees with the attendance record; dissertation/official attendance used,N
+Vila Valério,PH,MI_forms,28.0,attendees:27,Returned forms exceed recorded attendance; possible attendance under-count (flag kept),Y
+Vila Valério,PH,CCI_forms,28.0,attendees:27,Returned forms exceed recorded attendance; possible attendance under-count (flag kept),Y
+Vila Valério,PH,outreach_total,131.0,S2-implied 95.0,Official calculation sheet (explicit composition where available) used; S2 version kept for sensitivity,Y
+Baixo Guandu,PH,ph_overlap_total,11.0,recorded attendance 13,Earlier-attendance tally (earlier + none) differs from the recorded hearing attendance; tally reported separately and excluded from the main pooled share,Y
+Colatina,PH,ph_overlap_total,7.0,recorded attendance 6,Earlier-attendance tally (earlier + none) differs from the recorded hearing attendance; tally reported separately and excluded from the main pooled share,Y
+Governador Lindenberg,PH,ph_overlap_total,41.0,recorded attendance 78,Earlier-attendance tally (earlier + none) differs from the recorded hearing attendance; tally reported separately and excluded from the main pooled share,Y
+Itarana,PH,ph_overlap_total,74.0,recorded attendance 85,Earlier-attendance tally (earlier + none) differs from the recorded hearing attendance; tally reported separately and excluded from the main pooled share,Y
+Mantenópolis,PH,ph_overlap_total,19.0,recorded attendance 18,Earlier-attendance tally (earlier + none) differs from the recorded hearing attendance; tally reported separately and excluded from the main pooled share,Y
+Vila Valério,PH,ph_overlap_total,28.0,recorded attendance 27,Earlier-attendance tally (earlier + none) differs from the recorded hearing attendance; tally reported separately and excluded from the main pooled share,Y
