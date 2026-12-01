@@ -38,4 +38,11 @@ The files of the first release (an earlier supplementary table, the earlier scri
 
 ## Citation and contact
 
-Please cite the article. Questions: corresponding author, Rodrigo Pratte Santos (rodrigo.pratte@ufes.br), Environmental Sanitation Management Laboratory (LAGESA), Federal University of Espírito Santo. The licence of data and code is to be set by the repository owner.
+Please cite the article. Questions: corresponding author, Rodrigo Pratte Santos (rodrigo.pratte@ufes.br), Environmental Sanitation Management Laboratory (LAGESA), Federal University of Espírito Santo. Licences are described in the next section.
+
+## Licence
+
+* Code (`R/` and `provenance/`): MIT Licence (file `LICENSE`).
+* Data and results (`data/` and `output/`): Creative Commons Attribution 4.0 International, CC BY 4.0 (file `LICENSE-DATA.txt`; https://creativecommons.org/licenses/by/4.0/).
+
+Please cite the article when reusing the data or the code.
